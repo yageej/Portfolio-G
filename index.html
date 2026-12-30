@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GJ — Software Engineer</title>
+<title>GJ Argarin — Software Engineer</title>
 <meta name="claude:search" content="A one-page personal portfolio for a software engineer. Visitors read a profile, work history, skills and a list of GitHub projects, then reach contact links. Dark black background with bone-white serif headings, red accents and a black-and-white photo in the hero. Also known as a developer portfolio or personal resume site.">
 <script>document.documentElement.classList.add('js')</script>
-<meta name="description" content="GJ, software engineer. C#, Python, JavaScript, React. Portfolio and personal projects.">
+<meta name="description" content="Portfolio of GJ Argarin, a software engineer working with C#, Python, Node, React and AI-assisted engineering.">
+<link rel="canonical" href="https://argaringjdev.vercel.app/">
+<link rel="icon" href="assets/img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://argaringjdev.vercel.app/">
+<meta property="og:title" content="GJ Argarin — Software Engineer">
+<meta property="og:description" content="Portfolio of GJ Argarin, a software engineer working with C#, Python, Node, React and AI-assisted engineering.">
+<meta property="og:image" content="https://argaringjdev.vercel.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:"Playfair";src:url(assets/fonts/playfair-display-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(assets/fonts/dm-sans-latin.woff2) format("woff2");font-weight:100 1000;font-display:swap}
@@ -117,6 +128,10 @@ h2{font:400 clamp(2.2rem,4.6vw,3.6rem)/1 var(--display);text-transform:uppercase
 @media (hover:hover){.project:hover::before{width:60%}.project:hover{padding-left:.8rem}}
 .project h3{font:500 1.65rem/1.15 var(--display)}
 .project h3 a{text-decoration:none}
+.smaller{font:400 1.9rem/1.15 var(--display);margin:3.5rem 0 1.2rem}
+.smaller+.projects{border-top-color:var(--rule)}
+.smaller+.projects .project{padding:1.1rem 0}
+.smaller+.projects h3{font-size:1.25rem}
 .project p{color:var(--bone-2);font-size:.98rem}
 .stack{display:block;margin-top:.4rem;color:var(--curse-lt)}
 .state{white-space:nowrap;color:var(--ash)}
@@ -267,7 +282,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     <p class="lede">Eight years building and supporting production systems in C#, Node and React. Now working with Python, ERPNext and AI-assisted engineering at MicroSourcing PH.</p>
     <div class="hero-cta"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="#contact">Make contact</a></div>
   </div>
-  <figure class="portrait"><img src="assets/img/gj.jpg" alt="GJ in a beanie and clear glasses, sipping coffee in front of a woven textile wall" width="1100" height="1100"></figure>
+  <figure class="portrait"><img src="assets/img/gj.jpg" alt="GJ in a beanie and clear glasses, sipping coffee in front of a woven textile wall" width="1000" height="1000"></figure>
 </div>
 </div>
 
@@ -277,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   <div class="profile">
     <div>
       <p class="bio">Since 2018 I have built and maintained production systems across the Probe Group, first at Probe CX PH and now at MicroSourcing PH. My work spans C# ASP.NET, Node, React and Material UI on PostgreSQL and SQL Server; workforce-management integrations with Preceda, Workday, NICE WFM and the Matrix time-and-attendance app; and running the dev team&rsquo;s Freshservice queue, on-call support and server patching. Today I am building on Frappe ERPNext with Python and MariaDB, and leaning into AI-assisted engineering with Claude Code and Gemini. Outside work I create AI-assisted videos for YouTube and Facebook, and build workflow automations with n8n.</p>
-      <dl class="facts mono"><dt>Name</dt><dd>GJ</dd><dt>Role</dt><dd>Software Engineer, MicroSourcing PH</dd><dt>Experience</dt><dd>Since August 2018</dd><dt>Status</dt><dd>Open to collaboration</dd></dl>
+      <dl class="facts mono"><dt>Name</dt><dd>GJ Argarin</dd><dt>Role</dt><dd>Software Engineer, MicroSourcing PH</dd><dt>Experience</dt><dd>Since August 2018</dd><dt>Status</dt><dd>Open to collaboration</dd></dl>
     </div>
     <ul class="focus mono">
       <li><span>Backend</span><span class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-csharp"/></svg>C#</span> <span class="sk"><svg aria-hidden="true"><use href="#i-dotnet"/></svg>ASP.NET</span> <span class="sk"><svg aria-hidden="true"><use href="#i-nodedotjs"/></svg>Node</span> <span class="sk"><svg aria-hidden="true"><use href="#i-express"/></svg>Express</span></span></li>
@@ -318,7 +333,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     <div class="tech"><h3>C# / .NET</h3><p>New features and legacy modules in C# ASP.NET, backed by PostgreSQL and SQL Server.</p></div>
     <div class="tech"><h3>Python</h3><p>Frappe ERPNext development with MariaDB, plus automation and tooling scripts.</p></div>
     <div class="tech"><h3>React</h3><p>Front ends in React and Material UI, talking to Node APIs, including a module-federated ERP.</p></div>
-    <div class="tech"><h3>AI tooling</h3><p>AI-assisted engineering: I build and ship with agents like Claude Code and Gemini, and use ChatGPT for research. I also make YouTube and Facebook videos with AI and ElevenLabs voiceovers, and use n8n for workflow automation.</p></div>
+    <div class="tech"><h3>AI tooling</h3><p>Building with agents like Claude Code and Gemini, voicing videos with ElevenLabs, and automating workflows with n8n.</p></div>
   </div>
   <dl class="stackgrid"><div><dt>Languages</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-typescript"/></svg>TypeScript</span> <span class="sk"><svg aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span> <span class="sk"><svg aria-hidden="true"><use href="#i-python"/></svg>Python</span> <span class="sk"><svg aria-hidden="true"><use href="#i-csharp"/></svg>C#</span> <span class="sk"><svg aria-hidden="true"><use href="#i-html5"/></svg>HTML5</span></dd></div><div><dt>Frameworks</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-react"/></svg>React</span> <span class="sk"><svg aria-hidden="true"><use href="#i-react"/></svg>React Native</span> <span class="sk"><svg aria-hidden="true"><use href="#i-vuedotjs"/></svg>Vue.js</span> <span class="sk"><svg aria-hidden="true"><use href="#i-nextdotjs"/></svg>Next.js</span> <span class="sk"><svg aria-hidden="true"><use href="#i-nodedotjs"/></svg>Node.js</span> <span class="sk"><svg aria-hidden="true"><use href="#i-dotnet"/></svg>.NET</span></dd></div><div><dt>UI and data</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-mui"/></svg>Material UI</span> <span class="sk"><svg aria-hidden="true"><use href="#i-mantine"/></svg>Mantine</span> <span class="sk"><svg aria-hidden="true"><use href="#i-reactquery"/></svg>React Query</span> <span class="sk"><svg aria-hidden="true"><use href="#i-reactrouter"/></svg>React Router</span> <span class="sk"><svg aria-hidden="true"><use href="#i-reacthookform"/></svg>React Hook Form</span></dd></div><div><dt>Databases</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-postgresql"/></svg>PostgreSQL</span> <span class="sk"><svg aria-hidden="true"><use href="#i-microsoftsqlserver"/></svg>SQL Server</span> <span class="sk"><svg aria-hidden="true"><use href="#i-mysql"/></svg>MySQL</span> <span class="sk"><svg aria-hidden="true"><use href="#i-mariadb"/></svg>MariaDB</span> <span class="sk"><svg aria-hidden="true"><use href="#i-powerbi"/></svg>Power BI</span></dd></div><div><dt>Tooling</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-git"/></svg>Git</span> <span class="sk"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</span> <span class="sk"><svg aria-hidden="true"><use href="#i-gitlab"/></svg>GitLab</span> <span class="sk"><svg aria-hidden="true"><use href="#i-gitlab"/></svg>GitLab CI</span> <span class="sk"><svg aria-hidden="true"><use href="#i-subversion"/></svg>SVN (TortoiseSVN)</span> <span class="sk"><svg aria-hidden="true"><use href="#i-jira"/></svg>Jira</span> <span class="sk"><svg aria-hidden="true"><use href="#i-openproject"/></svg>OpenProject</span> <span class="sk"><svg aria-hidden="true"><use href="#i-postman"/></svg>Postman</span> <span class="sk"><svg aria-hidden="true"><use href="#i-microsoftsqlserver"/></svg>SSMS</span> <span class="sk"><svg aria-hidden="true"><use href="#i-notion"/></svg>Notion</span> <span class="sk"><svg aria-hidden="true"><use href="#i-figma"/></svg>Figma</span> <span class="sk"><svg aria-hidden="true"><use href="#i-n8n"/></svg>n8n</span></dd></div><div><dt>Creative</dt><dd class="sks"><span class="sk"><svg aria-hidden="true"><use href="#i-adobephotoshop"/></svg>Photoshop</span> <span class="sk"><svg aria-hidden="true"><use href="#i-adobepremierepro"/></svg>Premiere Pro</span> <span class="sk"><svg aria-hidden="true"><use href="#i-adobelightroom"/></svg>Lightroom</span> <span class="sk"><svg aria-hidden="true"><use href="#i-elevenlabs"/></svg>ElevenLabs</span></dd></div></dl>
 </div>
@@ -331,14 +346,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     <li class="project"><h3><a href="https://pocket-stark-app.vercel.app">Pocket Stark</a></h3><p>A personal finance tracker for web, iOS and Android from one codebase. Money is stored as integer cents, with custom categories and reports.<span class="mono stack">Expo · TypeScript · Supabase · TanStack Query · Zod</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
     <li class="project"><h3><a href="https://peppered.vercel.app">Peppered</a></h3><p>A simple daily food and supplement tracker, and Pocket Stark&rsquo;s sister app. Named after my dog, Pepper.<span class="mono stack">Expo · TypeScript · Supabase</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
     <li class="project"><h3>AIOffice</h3><p>A pixel-art office of AI bots. I tell the manager what I need; coder, reviewer and release bots do the work and bring back only the decisions.<span class="mono stack">Claude Agent SDK · OpenAI Codex CLI · TypeScript</span></p><span class="mono state done">Shipped</span></li>
+    <li class="project"><h3>AI Video Pipeline</h3><p>A code-driven pipeline that turns Taglish short stories into animated Facebook Reels: script, AI voiceover, 2D cartoon scenes with camera moves, music and cover, built with Python (build.py).<span class="mono stack">Python · ElevenLabs · Gemini/Flow · Claude</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3>Macros Logger</h3><p>Food search with calorie and macro tracking, for web and mobile.<span class="mono stack">Node · React · npm workspaces</span></p><span class="mono state done">Shipped</span></li>
     <li class="project"><h3>PyQuest: The Code Dungeon</h3><p>A retro text-based RPG that teaches Python, playable in the terminal or in the browser. No dependencies.<span class="mono stack">Python · JavaScript</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3>devlog</h3><p>A GitHub-styled activity tracker for learning programming languages, from beginner to advanced. One HTML file, no build step.<span class="mono stack">HTML · CSS · JavaScript</span></p><span class="mono state">In progress</span></li>
+  </ol>
+  <h3 class="smaller">Smaller builds</h3>
+  <ol class="projects">
     <li class="project"><h3><a href="https://github.com/yageej/Dev_2026/tree/main/TaskLogger">Task Logger</a></h3><p>A React app for logging tasks, built on Vite.<span class="mono stack">React · Vite</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3><a href="https://github.com/yageej/Dev_2026/tree/main/node-api-db-crypto">Crypto API + Front End</a></h3><p>A Node and Express API with its own plain JavaScript front end.<span class="mono stack">Node · Express · JavaScript</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3><a href="https://github.com/yageej/Dev_2026/tree/main/Pokemon">Pokémon and Weather Apps</a></h3><p>Two API-backed apps, each with a Node backend and a separate front end.<span class="mono stack">Node · Express · JavaScript</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3><a href="https://github.com/yageej/Dev_2026/tree/main/Daily_DashBoard">Daily Dashboard and Classic Calculator</a></h3><p>Small vanilla HTML, CSS and JavaScript builds. Fundamentals, kept sharp.<span class="mono stack">HTML · CSS · JavaScript</span></p><span class="mono state">In progress</span></li>
-    <li class="project"><h3>AI Video Pipeline</h3><p>A code-driven pipeline that turns Taglish short stories into animated Facebook Reels: script, AI voiceover, 2D cartoon scenes with camera moves, music and cover, built with Python (build.py).<span class="mono stack">Python · ElevenLabs · Gemini/Flow · Claude</span></p><span class="mono state">In progress</span></li>
   </ol>
 </div>
 </section>
@@ -352,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 </section>
 </main>
 <a class="fab" href="#contact">Contact me</a>
-<footer><div class="wrap mono"><span>© 2026 GJ</span><span>Built by hand</span></div></footer>
+<footer><div class="wrap mono"><span>© 2026 GJ Argarin</span></div></footer>
 <script>
 // header hides once you scroll down; floating contact shows instead
 addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>120),{passive:true});
