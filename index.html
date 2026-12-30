@@ -128,6 +128,27 @@ h2{font:400 clamp(2.2rem,4.6vw,3.6rem)/1 var(--display);text-transform:uppercase
 @media (hover:hover){.project:hover::before{width:60%}.project:hover{padding-left:.8rem}}
 .project h3{font:500 1.65rem/1.15 var(--display)}
 .project h3 a{text-decoration:none}
+.pop{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-underline-offset:.22em}
+.pop:hover{color:var(--blood-lt)}
+.project h3 .pop{text-decoration:underline;text-decoration-color:var(--blood-lt);text-decoration-thickness:2px}
+.pop::after{content:"Preview";display:inline-block;margin-left:.8rem;padding:.3rem .55rem;border:1px solid var(--blood-lt);color:var(--blood-lt);font:400 .68rem/1 var(--mono);letter-spacing:.08em;vertical-align:.3em;transition:background .3s var(--ease),color .3s var(--ease)}
+.pop:hover::after{background:var(--blood);border-color:var(--blood);color:var(--bone)}
+.card{margin:auto;padding:0;width:min(92vw,46rem);max-height:90dvh;overflow:auto;background:var(--void-2);color:var(--bone);border:1px solid var(--rule);border-radius:16px;box-shadow:0 40px 90px -20px #000}
+.card::backdrop{background:#000c;backdrop-filter:blur(6px)}
+.card-in{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:2rem;padding:1.6rem;align-items:center}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;border:1px solid var(--rule)}
+.track::-webkit-scrollbar{display:none}
+.track img{display:block;flex:none;width:100%;height:auto;scroll-snap-align:start}
+.nav{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;color:var(--bone-2)}
+.nav button{width:2.75rem;height:2.75rem;border:1px solid var(--rule);border-radius:50%;background:none;color:var(--bone);font:400 1.1rem/1 var(--body);cursor:pointer;transition:background .3s var(--ease)}
+.nav button:hover{background:var(--blood)}
+.card h3{font:500 2.2rem/1.1 var(--display);margin-bottom:.8rem}
+.card p{color:var(--bone-2)}
+.card .tags{color:var(--curse-lt);margin:1rem 0 1.6rem}
+.card .btn{display:inline-block}
+.card .x{position:absolute;top:.8rem;right:.8rem;width:2.75rem;height:2.75rem;border:0;border-radius:50%;background:var(--void);color:var(--bone);font:400 1.5rem/1 var(--body);cursor:pointer}
+html:has(.card[open]){overflow:hidden}
+@media (max-width:640px){.card-in{grid-template-columns:minmax(0,1fr);gap:1.2rem;padding:1.2rem}.card [role=group]{width:min(100%,12rem);margin:auto}}
 .smaller{font:400 1.9rem/1.15 var(--display);margin:3.5rem 0 1.2rem}
 .smaller+.projects{border-top-color:var(--rule)}
 .smaller+.projects .project{padding:1.1rem 0}
@@ -204,6 +225,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   .js .project .stack,.js .project .state{opacity:0;transform:translateX(-1rem);transition:opacity .6s var(--ease),transform .6s var(--ease)}
   .js .project .state{transition-delay:.15s}
   .js .project.typed .stack,.js .project.typed .state{opacity:1;transform:none}
+  .card[open]{animation:pop .45s var(--ease)}
+  @keyframes pop{from{opacity:0;transform:translateY(1.5rem) scale(.94)}}
   /* bio: drop cap and typing clash, so it sharpens in like the hero intro */
   .js #profile .bio{opacity:0;filter:blur(6px);transition:opacity 1s var(--ease) .3s,filter 1s var(--ease) .3s}
   .js #profile.in .bio{opacity:1;filter:none}
@@ -343,8 +366,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 <div class="wrap">
   <div class="head"><div><h2>Projects</h2><p>Apps I build outside work. Linked ones open the live app or its code; the rest live in a private repo.</p></div></div>
   <ol class="projects">
-    <li class="project"><h3><a href="https://pocket-stark-app.vercel.app">Pocket Stark</a></h3><p>A personal finance tracker for web, iOS and Android from one codebase. Money is stored as integer cents, with custom categories and reports.<span class="mono stack">Expo · TypeScript · Supabase · TanStack Query · Zod</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
-    <li class="project"><h3><a href="https://peppered.vercel.app">Peppered</a></h3><p>A simple daily food and supplement tracker, and Pocket Stark&rsquo;s sister app. Named after my dog, Pepper.<span class="mono stack">Expo · TypeScript · Supabase</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
+    <li class="project"><h3><button class="pop" type="button" data-href="https://pocket-stark-app.vercel.app" data-shots="assets/img/pocket-stark.jpg|Pocket Stark home screen: net worth, bills due this week and budgets, with sample data;assets/img/pocket-stark-2.jpg|Pocket Stark bills screen: monthly calendar and overdue bills, with sample data;assets/img/pocket-stark-3.jpg|Pocket Stark accounts screen: goals, budgets and account balances, with sample data" aria-haspopup="dialog">Pocket Stark</button></h3><p>A personal finance tracker for web, iOS and Android from one codebase. Money is stored as integer cents, with custom categories and reports.<span class="mono stack">Expo · TypeScript · Supabase · TanStack Query · Zod</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
+    <li class="project"><h3><button class="pop" type="button" data-href="https://peppered.vercel.app" data-shots="assets/img/peppered.jpg|Peppered daily screen: calories left, macros, water, supplements and fasting, with sample data;assets/img/peppered-2.jpg|Peppered progress screen: weekly calorie chart and monthly calendar, with sample data;assets/img/peppered-3.jpg|Peppered food search screen: recent foods with one-tap add, with sample data" aria-haspopup="dialog">Peppered</button></h3><p>A simple daily food and supplement tracker, and Pocket Stark&rsquo;s sister app. Named after my dog, Pepper.<span class="mono stack">Expo · TypeScript · Supabase</span></p><span class="mono state done">Shipped · Live on Vercel</span></li>
     <li class="project"><h3>AIOffice</h3><p>A pixel-art office of AI bots. I tell the manager what I need; coder, reviewer and release bots do the work and bring back only the decisions.<span class="mono stack">Claude Agent SDK · OpenAI Codex CLI · TypeScript</span></p><span class="mono state done">Shipped</span></li>
     <li class="project"><h3>AI Video Pipeline</h3><p>A code-driven pipeline that turns Taglish short stories into animated Facebook Reels: script, AI voiceover, 2D cartoon scenes with camera moves, music and cover, built with Python (build.py).<span class="mono stack">Python · ElevenLabs · Gemini/Flow · Claude</span></p><span class="mono state">In progress</span></li>
     <li class="project"><h3>Macros Logger</h3><p>Food search with calorie and macro tracking, for web and mobile.<span class="mono stack">Node · React · npm workspaces</span></p><span class="mono state done">Shipped</span></li>
@@ -369,6 +392,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 </div>
 </section>
 </main>
+<dialog class="card" aria-labelledby="card-t"><div class="card-in"><div role="group" aria-label="Screenshots"><div class="track"></div><div class="nav"><button type="button" aria-label="Previous screenshot">&larr;</button><span class="mono" aria-live="polite"></span><button type="button" autofocus aria-label="Next screenshot">&rarr;</button></div></div><div><h3 id="card-t"></h3><p class="d"></p><p class="mono tags"></p><a class="btn primary" target="_blank" rel="noopener">Open app</a></div></div><button class="x" type="button" aria-label="Close">&times;</button></dialog>
 <a class="fab" href="#contact">Contact me</a>
 <footer><div class="wrap mono"><span>© 2026 GJ Argarin</span></div></footer>
 <script>
@@ -392,12 +416,28 @@ const arrive=new IntersectionObserver(([e])=>{if(e.isIntersecting){arrive.unobse
 const replay=()=>{links.classList.add('replay');void links.offsetWidth;arrive.unobserve(links);arrive.observe(links)};
 document.querySelectorAll('a[href="#contact"]').forEach(a=>a.addEventListener('click',replay));
 const gt=document.querySelector('#contact h2');gt.style.cursor='pointer';gt.addEventListener('click',replay);
+// project titles with screenshots are buttons that open a popup card
+const card=document.querySelector('.card'),cq=q=>card.querySelector(q);
+// carousel: arrows, arrow keys or swipe
+const track=cq('.track'),[prev,next]=card.querySelectorAll('.nav button');let at=0,settle;
+const count=()=>{cq('.nav span').textContent=`${at+1} / ${track.children.length}`};
+const go=d=>{const n=track.children.length;at=(at+d+n)%n;count();track.scrollTo({left:at*track.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
+prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
+card.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}});
+track.addEventListener('scroll',()=>{clearTimeout(settle);settle=setTimeout(()=>{at=Math.round(track.scrollLeft/track.clientWidth);count()},150)},{passive:true});
+document.querySelectorAll('.pop').forEach(a=>{const row=a.closest('.project'),name=a.textContent;a.addEventListener('click',()=>{
+  
+  const stack=row.querySelector('.stack').textContent;
+  track.replaceChildren(...a.dataset.shots.split(';').map(x=>{const[src,alt]=x.split('|');return Object.assign(new Image(560,983),{src,alt})}));
+  cq('h3').textContent=name;cq('.d').textContent=row.querySelector('p').textContent.replace(stack,'');cq('.tags').textContent=stack;cq('.btn').href=a.dataset.href;card.showModal();track.scrollLeft=0;at=0;count()})});
+cq('.x').addEventListener('click',()=>card.close());
+card.addEventListener('click',e=>{if(e.target===card)card.close()});
 // type out headings and short copy as each section scrolls in
 if(matchMedia('(prefers-reduced-motion:no-preference)').matches){
   // project descriptions share their <p> with the stack line, so type only the leading text
   document.querySelectorAll('#projects .project p').forEach(p=>{const n=p.firstChild;if(n&&n.nodeType===3){const d=document.createElement('span');d.textContent=n.textContent;p.replaceChild(d,n);d.className='desc'}});
-  // type inside a title's link, not over it, or the link is lost
-  const typeEls=[...document.querySelectorAll('section:not(#contact) h2, section:not(#contact) .head p, #record .era h3, #record .era li, #techniques .tech h3, #techniques .tech p, #projects .project h3, #projects .project .desc')].map(el=>el.querySelector('a')||el);
+  // type inside a title's link or button, not over it, or it is lost
+  const typeEls=[...document.querySelectorAll('section:not(#contact) h2, section:not(#contact) .head p, #record .era h3, #record .era li, #techniques .tech h3, #techniques .tech p, #projects .project h3, #projects .project .desc')].map(el=>el.querySelector('a,button')||el);
   typeEls.forEach(el=>{const txt=el.textContent;el.dataset.tw=txt;el.textContent='';el.insertAdjacentHTML('beforeend','<span class="tw-t"></span><span class="tw-r"></span>');el.lastChild.textContent=txt});
   const type=el=>{el.classList.add('tw-on');const t=el.firstChild,rest=el.lastChild,txt=el.dataset.tw,dur=Math.min(900,250+txt.length*3)/1.2,t0=performance.now();
     // time-based: several characters per frame, so long text finishes in under a second
